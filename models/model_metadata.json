@@ -1,0 +1,46 @@
+{
+  "features": [
+    "age",
+    "bmi",
+    "systolic_bp",
+    "diastolic_bp",
+    "heart_rate",
+    "glucose",
+    "cholesterol",
+    "smoking",
+    "exercise_hours_per_week",
+    "sleep_hours",
+    "stress_level",
+    "family_history"
+  ],
+  "label_map": {
+    "0": "Low",
+    "1": "Medium",
+    "2": "High"
+  },
+  "classifier_metrics": {
+    "accuracy": 0.939,
+    "auc_roc": 0.9859,
+    "cv_score": 0.9384
+  },
+  "regressor_metrics": {
+    "mae": 0.6174,
+    "r2": 0.9934
+  },
+  "feature_importances": {
+    "systolic_bp": 0.2503,
+    "age": 0.2458,
+    "diastolic_bp": 0.108,
+    "bmi": 0.0995,
+    "glucose": 0.0844,
+    "smoking": 0.0698,
+    "cholesterol": 0.04,
+    "exercise_hours_per_week": 0.0246,
+    "family_history": 0.022,
+    "stress_level": 0.0216,
+    "heart_rate": 0.0195,
+    "sleep_hours": 0.0147
+  },
+  "train_size": 4000,
+  "test_size": 1000
+}
